@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/GaneshShihire/DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/GaneshShihire/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/GaneshShihire/DSA/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
 | [0134-gas-station](https://github.com/GaneshShihire/DSA/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/GaneshShihire/DSA/tree/master/0135-candy) |
 | [0704-binary-search](https://github.com/GaneshShihire/DSA/tree/master/0704-binary-search) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/GaneshShihire/DSA/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/GaneshShihire/DSA/tree/master/0013-roman-to-integer) |
+| [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/GaneshShihire/DSA/tree/master/0202-happy-number) |
 | [3894-traffic-signal-color](https://github.com/GaneshShihire/DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -62,4 +64,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/GaneshShihire/DSA/tree/master/3894-traffic-signal-color) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
