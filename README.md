@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
 | [0134-gas-station](https://github.com/GaneshShihire/DSA/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/GaneshShihire/DSA/tree/master/0135-candy) |
+| [0380-insert-delete-getrandom-o1](https://github.com/GaneshShihire/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [0704-binary-search](https://github.com/GaneshShihire/DSA/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/GaneshShihire/DSA/tree/master/0013-roman-to-integer) |
 | [0202-happy-number](https://github.com/GaneshShihire/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/GaneshShihire/DSA/tree/master/0242-valid-anagram) |
+| [0380-insert-delete-getrandom-o1](https://github.com/GaneshShihire/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 ## Math
 |  |
 | ------- |
@@ -41,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/GaneshShihire/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
 | [0202-happy-number](https://github.com/GaneshShihire/DSA/tree/master/0202-happy-number) |
+| [0380-insert-delete-getrandom-o1](https://github.com/GaneshShihire/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 | [3894-traffic-signal-color](https://github.com/GaneshShihire/DSA/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
@@ -68,4 +71,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/GaneshShihire/DSA/tree/master/0048-rotate-image) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/GaneshShihire/DSA/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/GaneshShihire/DSA/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
